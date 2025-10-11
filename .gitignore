@@ -28,8 +28,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env
-.env.local
 .env.build
 .env.development.local
 .env.test.local
@@ -37,3 +35,8 @@ yarn-error.log*
 
 # vercel
 .vercel
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
